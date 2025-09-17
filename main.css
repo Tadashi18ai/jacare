@@ -1,0 +1,48 @@
+body{
+ font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+}
+
+h3{
+    font-family: 'Courier New', Courier, monospace;
+}
+
+img[src="IMG/OIP.jpg"]{
+    border-radius: 50%;
+}
+
+#GABRIELKAIO{
+    width: 100px;
+    height: 50px;
+}
+
+.goias{
+    width: 3500px;
+    height: 800px;
+    border-radius: 300%;
+}
+
+.quadrado{
+    width: 100px;
+    height: 100px;
+    background-color: hotpink;
+
+}
+
+.quadrado:hover{
+    background-color: green;
+}
+
+#p1{
+    font-family: 'Courier New', Courier, monospace;
+}
+
+#p1:hover{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+@media screen and (max-width: 60px){
+    .colum{
+        width: 100%;
+    }
+}
